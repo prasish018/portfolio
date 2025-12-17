@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prasish Gautam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img.jpg" >
+</head>
+<body> 
+
+  <nav >
+
+    <div  class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+    <ul id="nav-list">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact-footer">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Prasish Gautam</span></h1>
+      <div class="typing-container">
+        <div class="typing" id="typing"></div>
+      </div>
+      <p>I design and build responsive websites that combine creativity, clean code, and exceptional user experience.</p>
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="resume.pdf" download class="btn"><i class="fas fa-download"></i> Resume</a>
+    </div>
+    <div class="hero-image">
+      <img src="img.jpg" alt="Profile"/>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>I'm a <span class="highlight">passionate web developer</span> with expertise in creating elegant, user-friendly digital experiences. My journey in web development started with a curiosity about how websites work and has evolved into a fulfilling career focused on bringing ideas to life in the digital space.</p>
+        <p>Specializing in <span class="highlight">front-end development</span>, I work with HTML, CSS, JavaScript and modern frameworks to build responsive, accessible websites. I believe great design and functionality should go hand-in-hand, creating interfaces that are both beautiful and intuitive to use.</p>
+        <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing my knowledge through mentoring and blogging. I'm constantly learning and growing to stay at the forefront of web development trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><i class="fab fa-html5"></i><h4>HTML5</h4><div class="skill-level"><div class="skill-level-fill" style="width:95%"></div></div></div>
+      <div class="skill"><i class="fab fa-css3-alt"></i><h4>CSS3</h4><div class="skill-level"><div class="skill-level-fill" style="width:90%"></div></div></div>
+      <div class="skill"><i class="fab fa-js"></i><h4>JavaScript</h4><div class="skill-level"><div class="skill-level-fill" style="width:85%"></div></div></div>
+      <div class="skill"><i class="fab fa-react"></i><h4>React</h4><div class="skill-level"><div class="skill-level-fill" style="width:80%"></div></div></div>
+      <div class="skill"><i class="fab fa-python"></i><h4>Python</h4><div class="skill-level"><div class="skill-level-fill" style="width:75%"></div></div></div>
+      <div class="skill"><i class="fab fa-github"></i><h4>Git/GitHub</h4><div class="skill-level"><div class="skill-level-fill" style="width:88%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="service"><i class="fas fa-laptop-code"></i><h3>Web Development</h3><p>Custom, responsive websites built with clean and modern code that work flawlessly across all devices and browsers.</p></div>
+      <div class="service"><i class="fas fa-paint-brush"></i><h3>UI/UX Design</h3><p>User-centered design solutions that focus on creating intuitive interfaces and seamless user experiences.</p></div>
+      <div class="service"><i class="fas fa-mobile-alt"></i><h3>App Design</h3><p>Beautiful and functional mobile application interfaces designed for both Android and iOS platforms.</p></div>
+      <div class="service"><i class="fas fa-search"></i><h3>SEO Optimization</h3><p>Enhancing website visibility through search engine optimization strategies that drive organic traffic.</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <!-- Portfolio Website -->
+       
+      <div class="project" data-title="Portfolio Website" data-desc="A fully responsive personal portfolio website built with HTML, CSS, and JavaScript. Features smooth animations, responsive design, and clean code structure." data-tags="HTML,CSS,JavaScript">
+        <div class="project-image"></div>
+        <h3>Portfolio Website</h3>
+        <p>Modern and responsive personal portfolio design</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML5</span>
+          <span class="project-tag">CSS3</span>
+          <span class="project-tag">JavaScript</span>
+        </div>
+      </div>
+     
+      <div class="project" data-title="Student Database Management System" data-desc="A console-based SDMS project in C with admin, teacher, and student functionalities, including CRUD operations, attendance, and assignment tracking." data-tags="C,Console,File I/O">
+        <div class="project-image"></div>
+        <h3>SDMS Project</h3>
+        <p>Console-based student database management system</p>
+        <div class="project-tags">
+          <span class="project-tag">C</span>
+          <span class="project-tag">Console</span>
+          <span class="project-tag">File I/O</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/prasish018/Student-Database-Management-System/blob/main/code.c" target="_blank" class="btn small">View Code</a>
+          <a href="https://github.com/prasish018/Student-Database-Management-System/blob/main/Complete%20Documentation%20of%20SDMS.docx" target="_blank" download class="btn small outline">Download Docs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & FOOTER -->
+  <footer id="contact-footer">
+    <h2>Contact Me</h2>
+    <p>Let's collaborate and create something amazing together! Feel free to reach out with any questions or project inquiries.</p>
+    
+ 
+    
+    <div class="contact-icons">
+      <a href="mailto:gautamprasish5@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/prasish018" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      
+    </div>
+    
+    <div class="credits">&copy; 2025 Prasish Gautam | All Rights Reserved</div>
+  </footer>
+
+  <div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
